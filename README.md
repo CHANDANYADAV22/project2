@@ -1,3 +1,3 @@
 #  new project
 
- this project was created by an local sysytem
+ this project was created by an local sysytem.
